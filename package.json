@@ -1,0 +1,13 @@
+{
+  "name": "api-ecommerce-erros-validacao",
+  "version": "1.0.0",
+  "description": "API de E-commerce com validacao de entrada, tratamento global de erros e excecoes customizadas",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js"
+  },
+  "dependencies": {
+    "express": "^4.21.1",
+    "zod": "^3.23.8"
+  }
+}
